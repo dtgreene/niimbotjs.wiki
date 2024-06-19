@@ -1,4 +1,4 @@
-[github-wiki-example](../wiki/Home) / LabelType
+[niimbotjs](../wiki/Home) / LabelType
 
 # Enumeration: LabelType
 

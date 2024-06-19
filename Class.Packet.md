@@ -1,4 +1,4 @@
-[github-wiki-example](../wiki/Home) / Packet
+[niimbotjs](../wiki/Home) / Packet
 
 # Class: Packet
 
@@ -21,7 +21,7 @@
 
 #### Source
 
-lib/packet.ts:6
+[lib/packet.ts:6](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/packet.ts#L6)
 
 ## Properties
 
@@ -42,7 +42,7 @@ lib/packet.ts:6
 
 #### Source
 
-lib/packet.ts:27
+[lib/packet.ts:27](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/packet.ts#L27)
 
 ***
 
@@ -62,4 +62,4 @@ lib/packet.ts:27
 
 #### Source
 
-lib/packet.ts:10
+[lib/packet.ts:10](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/packet.ts#L10)

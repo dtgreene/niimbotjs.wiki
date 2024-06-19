@@ -1,4 +1,4 @@
-[github-wiki-example](../wiki/Home) / PrinterClient
+[niimbotjs](../wiki/Home) / PrinterClient
 
 # Class: PrinterClient
 
@@ -37,7 +37,7 @@
 
 #### Source
 
-lib/printer.ts:313
+[lib/printer.ts:321](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/printer.ts#L321)
 
 ***
 
@@ -51,7 +51,7 @@ lib/printer.ts:313
 
 #### Source
 
-lib/printer.ts:54
+[lib/printer.ts:54](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/printer.ts#L54)
 
 ***
 
@@ -65,7 +65,7 @@ lib/printer.ts:54
 
 #### Source
 
-lib/printer.ts:294
+[lib/printer.ts:302](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/printer.ts#L302)
 
 ***
 
@@ -79,7 +79,7 @@ lib/printer.ts:294
 
 #### Source
 
-lib/printer.ts:288
+[lib/printer.ts:296](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/printer.ts#L296)
 
 ***
 
@@ -104,7 +104,7 @@ lib/printer.ts:288
 
 #### Source
 
-lib/printer.ts:205
+[lib/printer.ts:213](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/printer.ts#L213)
 
 ***
 
@@ -124,7 +124,7 @@ lib/printer.ts:205
 
 #### Source
 
-lib/printer.ts:183
+[lib/printer.ts:191](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/printer.ts#L191)
 
 ***
 
@@ -144,7 +144,7 @@ lib/printer.ts:183
 
 #### Source
 
-lib/printer.ts:170
+[lib/printer.ts:178](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/printer.ts#L178)
 
 ***
 
@@ -167,7 +167,7 @@ lib/printer.ts:170
 
 #### Source
 
-lib/printer.ts:240
+[lib/printer.ts:248](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/printer.ts#L248)
 
 ***
 
@@ -187,7 +187,7 @@ lib/printer.ts:240
 
 #### Source
 
-lib/printer.ts:51
+[lib/printer.ts:51](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/printer.ts#L51)
 
 ***
 
@@ -209,7 +209,7 @@ lib/printer.ts:51
 
 #### Source
 
-lib/printer.ts:137
+[lib/printer.ts:137](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/printer.ts#L137)
 
 ***
 
@@ -223,7 +223,7 @@ lib/printer.ts:137
 
 #### Source
 
-lib/printer.ts:108
+[lib/printer.ts:108](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/printer.ts#L108)
 
 ***
 
@@ -243,7 +243,7 @@ lib/printer.ts:108
 
 #### Source
 
-lib/printer.ts:77
+[lib/printer.ts:77](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/printer.ts#L77)
 
 ***
 
@@ -265,7 +265,7 @@ lib/printer.ts:77
 
 #### Source
 
-lib/printer.ts:57
+[lib/printer.ts:57](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/printer.ts#L57)
 
 ***
 
@@ -285,7 +285,7 @@ lib/printer.ts:57
 
 #### Source
 
-lib/printer.ts:309
+[lib/printer.ts:317](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/printer.ts#L317)
 
 ***
 
@@ -306,7 +306,7 @@ lib/printer.ts:309
 
 #### Source
 
-lib/printer.ts:297
+[lib/printer.ts:305](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/printer.ts#L305)
 
 ***
 
@@ -326,7 +326,7 @@ lib/printer.ts:297
 
 #### Source
 
-lib/printer.ts:278
+[lib/printer.ts:286](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/printer.ts#L286)
 
 ***
 
@@ -346,7 +346,7 @@ lib/printer.ts:278
 
 #### Source
 
-lib/printer.ts:274
+[lib/printer.ts:282](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/printer.ts#L282)
 
 ***
 
@@ -366,7 +366,7 @@ lib/printer.ts:274
 
 #### Source
 
-lib/printer.ts:305
+[lib/printer.ts:313](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/printer.ts#L313)
 
 ***
 
@@ -380,7 +380,7 @@ lib/printer.ts:305
 
 #### Source
 
-lib/printer.ts:291
+[lib/printer.ts:299](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/printer.ts#L299)
 
 ***
 
@@ -394,4 +394,4 @@ lib/printer.ts:291
 
 #### Source
 
-lib/printer.ts:285
+[lib/printer.ts:293](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/printer.ts#L293)

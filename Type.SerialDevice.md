@@ -1,4 +1,4 @@
-[github-wiki-example](../wiki/Home) / SerialDevice
+[niimbotjs](../wiki/Home) / SerialDevice
 
 # Type alias: SerialDevice
 
@@ -15,4 +15,4 @@
 
 ## Source
 
-lib/serial.ts:12
+[lib/serial.ts:12](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/serial.ts#L12)

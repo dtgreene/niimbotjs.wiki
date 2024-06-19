@@ -1,4 +1,4 @@
-[github-wiki-example](../wiki/Home) / InfoCode
+[niimbotjs](../wiki/Home) / InfoCode
 
 # Enumeration: InfoCode
 

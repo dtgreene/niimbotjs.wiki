@@ -1,4 +1,4 @@
-[github-wiki-example](../wiki/Home) / SerialTransport
+[niimbotjs](../wiki/Home) / SerialTransport
 
 # Class: SerialTransport
 
@@ -30,7 +30,7 @@
 
 #### Source
 
-lib/serial.ts:48
+[lib/serial.ts:48](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/serial.ts#L48)
 
 ***
 
@@ -44,7 +44,7 @@ lib/serial.ts:48
 
 #### Source
 
-lib/serial.ts:21
+[lib/serial.ts:21](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/serial.ts#L21)
 
 ***
 
@@ -58,7 +58,7 @@ lib/serial.ts:21
 
 #### Source
 
-lib/serial.ts:54
+[lib/serial.ts:54](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/serial.ts#L54)
 
 ***
 
@@ -78,7 +78,7 @@ lib/serial.ts:54
 
 #### Source
 
-lib/serial.ts:24
+[lib/serial.ts:24](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/serial.ts#L24)
 
 ***
 
@@ -98,7 +98,7 @@ lib/serial.ts:24
 
 #### Source
 
-lib/serial.ts:57
+[lib/serial.ts:57](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/serial.ts#L57)
 
 ***
 
@@ -118,4 +118,4 @@ lib/serial.ts:57
 
 #### Source
 
-lib/serial.ts:61
+[lib/serial.ts:61](https://github.com/dtgreene/niimbotjs/blob/b61f90767c05c1351fb72c62a01ca2dcbf83643c/src/lib/serial.ts#L61)

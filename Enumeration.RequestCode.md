@@ -1,4 +1,4 @@
-[github-wiki-example](../wiki/Home) / RequestCode
+[niimbotjs](../wiki/Home) / RequestCode
 
 # Enumeration: RequestCode
 
